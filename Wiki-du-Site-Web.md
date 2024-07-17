@@ -1,6 +1,6 @@
 # Bienvenue sur le Wiki du site web de l'Empire Breton 📖
 ***
-Ce site a été développé en sur une structure `HTML`, à laquelle a été ajouté du style `CSS` et du script `JavaScript`.
+Ce site web a été developpé par [gaelBZH](https://github.com/gaelBZH) et [RLRGC](https://github.com/RLRGC). Il est principalement destiné au Serveur Discord Empire Breton, avec plusieurs pages qui lui sont dédiées. Ce site n'est pas commercial, il n'est destiné qu'à des fins de loisir pour les developpeurs et les membres du serveur discord. Ce site a été développé en sur une structure `HTML`, à laquelle a été ajouté du style `CSS` et du script `JavaScript`.
 Il a été développé par _gaelBZH_ et _RLRGC_.
 
 ***
